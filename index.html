@@ -10690,16 +10690,16 @@ document.addEventListener('DOMContentLoaded', function() {
       </div>
     </div>
 
-    <script src="./js/atlas-classification.js?v=2026-12-19-certified-results-v3"></script>
-    <script src="./js/atlas-core.js?v=2026-12-19-certified-results-v3"></script>
-    <script src="./js/atlas-data.js?v=2026-12-19-certified-results-v3"></script>
-    <script src="./js/atlas-display.js?v=2026-12-19-certified-results-v3"></script>
-    <script src="./js/atlas-election.js?v=2026-12-19-certified-results-v3"></script>
-    <script src="./js/atlas-manifest.js?v=2026-12-19-certified-results-v3"></script>
-    <script src="./js/atlas-regions.js?v=2026-12-19-certified-results-v3"></script>
-    <script src="./js/atlas-trends.js?v=2026-12-19-certified-results-v3"></script>
-    <script src="./js/atlas-turnout.js?v=2026-12-19-certified-results-v3"></script>
-    <script src="./js/atlas-url-state.js?v=2026-12-19-certified-results-v3"></script>
+    <script src="./js/atlas-classification.js?v=2026-12-19-certified-results-v4"></script>
+    <script src="./js/atlas-core.js?v=2026-12-19-certified-results-v4"></script>
+    <script src="./js/atlas-data.js?v=2026-12-19-certified-results-v4"></script>
+    <script src="./js/atlas-display.js?v=2026-12-19-certified-results-v4"></script>
+    <script src="./js/atlas-election.js?v=2026-12-19-certified-results-v4"></script>
+    <script src="./js/atlas-manifest.js?v=2026-12-19-certified-results-v4"></script>
+    <script src="./js/atlas-regions.js?v=2026-12-19-certified-results-v4"></script>
+    <script src="./js/atlas-trends.js?v=2026-12-19-certified-results-v4"></script>
+    <script src="./js/atlas-turnout.js?v=2026-12-19-certified-results-v4"></script>
+    <script src="./js/atlas-url-state.js?v=2026-12-19-certified-results-v4"></script>
     <script>
     // --- CONFIG ---
     const ATLAS_CREATOR_SIGNATURE = Object.freeze({
@@ -10732,8 +10732,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-19-certified-results-v3';
-    const APP_BUILD_ID = '2026-12-19-certified-results-v3';
+    const DATA_CACHE_BUSTER = '2026-12-19-certified-results-v4';
+    const APP_BUILD_ID = '2026-12-19-certified-results-v4';
 
     function withCacheBuster(path) {
       return window.AtlasData.withCacheBuster(path, DATA_CACHE_BUSTER);
@@ -20189,7 +20189,7 @@ document.addEventListener('DOMContentLoaded', function() {
           ? getActiveDistrictManifest()
           : [])
       ].find(entry => entry && entry.contest_type === contestType && Number(entry.year) === Number(year))?.result_status;
-      const statusSuffix = status === 'pending_certification' ? ' (certification pending)' : status === 'certified' ? ' (certified)' : status === 'unofficial' ? ' (unofficial)' : '';
+      const statusSuffix = status === 'pending_certification' ? ' (certification pending)' : status === 'unofficial' ? ' (unofficial)' : '';
       return Number.isFinite(Number(year)) ? `${officeName} ${year}${statusSuffix}` : officeName;
     }
 
