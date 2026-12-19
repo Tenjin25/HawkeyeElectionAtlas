@@ -1,11 +1,16 @@
 {
   "election": "2026 General Election",
   "election_date": "2026-11-03",
-  "status": "unofficial",
+  "status": "certified",
+  "certification_date": "2026-11-24",
+  "certification_source": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results",
+  "contest_statuses": {
+    "governor": "pending_certification"
+  },
   "state_election_id": "127077",
-  "state_version": "387235",
-  "state_settings_url": "https://electionresults.iowa.gov/IA/127077/387235/json/en/electionsettings.json",
-  "state_updated_at": "11/18/2026 11:52:17 AM CST",
+  "state_version": "387428",
+  "state_settings_url": "https://electionresults.iowa.gov/IA/127077/387428/json/en/electionsettings.json",
+  "state_updated_at": "11/24/2026 10:42:57 AM CST",
   "precincts_reporting": 1656,
   "precincts_participating": 1656,
   "counties": [
@@ -973,9 +978,9 @@
       "county": "Woodbury",
       "slug": "Woodbury",
       "election_id": "127174",
-      "version": "386799",
-      "report_url": "https://electionresults.iowa.gov/IA/Woodbury/127174/386799/reports/detailxml.zip",
-      "timestamp": "11/12/2026 2:18:18 PM CST",
+      "version": "387243",
+      "report_url": "https://electionresults.iowa.gov/IA/Woodbury/127174/387243/reports/detailxml.zip",
+      "timestamp": "11/18/2026 2:34:11 PM CST",
       "precincts": 44,
       "rows": 3288
     },

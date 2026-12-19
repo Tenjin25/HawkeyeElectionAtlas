@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download and normalize Iowa's unofficial 2026 general-election precinct feed."""
+"""Download and normalize Iowa's 2026 general-election precinct feed."""
 
 from __future__ import annotations
 
@@ -9,6 +9,8 @@ import gzip
 import io
 import json
 import re
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
@@ -48,8 +50,14 @@ class CountySource:
 
 def fetch_bytes(url: str, timeout: int = 60) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=timeout) as response:
-        return response.read()
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                return response.read()
+        except (urllib.error.URLError, OSError):
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
 
 
 def fetch_text(url: str, timeout: int = 60) -> str:
@@ -84,12 +92,12 @@ def normalize_office(label: str) -> tuple[str, str]:
     return aliases.get(office, office), ""
 
 
-def parse_participating_counties(settings: dict) -> list[tuple[str, str, str]]:
+def parse_participating_counties(settings: dict) -> list[tuple[str, str, str, str]]:
     raw_entries = settings["settings"]["electiondetails"]["participatingcounties"]
     counties = []
     for raw in raw_entries:
-        name, election_id, _version, *_ = raw.split("|")
-        counties.append((name.replace("_", " "), name, election_id))
+        name, election_id, version, *_ = raw.split("|")
+        counties.append((name.replace("_", " "), name, election_id, version))
     if len(counties) != 99:
         raise ValueError(f"Expected 99 participating counties, got {len(counties)}")
     return counties
@@ -169,6 +177,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=ROOT / "data/2026")
     args = parser.parse_args()
+    args.output_dir = args.output_dir.resolve()
 
     state_root = f"{BASE_URL}/IA/{STATE_ELECTION_ID}"
     state_version = fetch_text(f"{state_root}/current_ver.txt").strip()
@@ -179,9 +188,8 @@ def main() -> int:
     all_rows: list[dict[str, str]] = []
     sources: list[CountySource] = []
     county_dir = args.output_dir / "counties"
-    for county, slug, election_id in counties:
+    for county, slug, election_id, version in counties:
         county_root = f"{BASE_URL}/IA/{slug}/{election_id}"
-        version = fetch_text(f"{county_root}/current_ver.txt").strip()
         report_url = f"{county_root}/{version}/reports/detailxml.zip"
         rows, timestamp, precincts = parse_county_xml(county, fetch_bytes(report_url))
         output = county_dir / f"{ELECTION_DATE}__ia__general__{county_filename_slug(county)}__precinct.csv"
@@ -204,10 +212,16 @@ def main() -> int:
     combined = args.output_dir / f"{ELECTION_DATE}__ia__general__precinct.csv"
     all_rows.sort(key=lambda row: (row["county"], row["office"], row["district"], row["candidate"], row["precinct"]))
     write_csv(combined, all_rows)
+    official = "Official Results" in settings.get("pagesettings", {}).get("web", {}).get("header", "")
     manifest = {
         "election": "2026 General Election",
         "election_date": "2026-11-03",
-        "status": "unofficial",
+        "status": "certified" if official else "unofficial",
+        **({
+            "certification_date": "2026-11-24",
+            "certification_source": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results",
+            "contest_statuses": {"governor": "pending_certification"},
+        } if official else {}),
         "state_election_id": STATE_ELECTION_ID,
         "state_version": state_version,
         "state_settings_url": settings_url,

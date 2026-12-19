@@ -12,6 +12,9 @@ from collections import defaultdict
 from pathlib import Path
 
 
+from build_iowa_contest_slices import result_status
+
+
 ROOT = Path(__file__).resolve().parents[1]
 OFFICE_TYPES = {
     "PRESIDENT": "president",
@@ -508,7 +511,7 @@ def main() -> int:
                 "dem_total": int(contest_total(payload)[0]),
                 "rep_total": int(contest_total(payload)[1]),
                 "major_party_contested": True,
-                **({"result_status": "unofficial"} if year == 2026 else {}),
+                **result_status(year, contest_type),
             }
         )
 

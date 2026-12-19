@@ -539,7 +539,7 @@
       "dem_total": 631260,
       "rep_total": 702627,
       "major_party_contested": true,
-      "result_status": "unofficial"
+      "result_status": "certified"
     },
     {
       "year": 2026,
@@ -550,7 +550,7 @@
       "dem_total": 683177,
       "rep_total": 658090,
       "major_party_contested": true,
-      "result_status": "unofficial"
+      "result_status": "certified"
     },
     {
       "year": 2026,
@@ -561,7 +561,7 @@
       "dem_total": 668698,
       "rep_total": 660829,
       "major_party_contested": true,
-      "result_status": "unofficial"
+      "result_status": "certified"
     },
     {
       "year": 2026,
@@ -572,7 +572,7 @@
       "dem_total": 759570,
       "rep_total": 608025,
       "major_party_contested": true,
-      "result_status": "unofficial"
+      "result_status": "pending_certification"
     },
     {
       "year": 2026,
@@ -583,7 +583,7 @@
       "dem_total": 627868,
       "rep_total": 712522,
       "major_party_contested": true,
-      "result_status": "unofficial"
+      "result_status": "certified"
     },
     {
       "year": 2026,
@@ -594,7 +594,7 @@
       "dem_total": 657807,
       "rep_total": 665629,
       "major_party_contested": true,
-      "result_status": "unofficial"
+      "result_status": "certified"
     },
     {
       "year": 2026,
@@ -605,7 +605,7 @@
       "dem_total": 688613,
       "rep_total": 631276,
       "major_party_contested": true,
-      "result_status": "unofficial"
+      "result_status": "certified"
     }
   ]
 }

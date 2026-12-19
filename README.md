@@ -2,7 +2,7 @@
 
 Hawkeye Election Atlas is an interactive browser atlas for exploring Iowa election results by county, congressional district, Iowa House district, and Iowa Senate district.
 
-The current atlas includes statewide contests from 1980 through 2026 and district aggregations from 2000 through 2026. The 2026 results are unofficial election-night returns and will remain labeled that way until Iowa publishes its canvass. District results use Iowa's Plan 2 boundaries enacted in 2021. Negative signed margins represent Democratic leads; positive signed margins represent Republican leads.
+The current atlas includes statewide contests from 1980 through 2026 and district aggregations from 2000 through 2026. The 2026 results use Iowa’s official reporting feed from November 24, 2026, when the State Board of Canvassers certified the general election. The governor and lieutenant governor race remains labeled certification pending until the Iowa Legislature certifies it in January 2027. [Official canvass and precinct results](https://sos.iowa.gov/iowans/election-results-statistics). District results use Iowa's Plan 2 boundaries enacted in 2021. Negative signed margins represent Democratic leads; positive signed margins represent Republican leads.
 
 ## Run locally
 

@@ -150,6 +150,14 @@ def load_counties():
     return out
 
 
+def result_status(year: int, contest_type: str) -> dict[str, str]:
+    if year != 2026:
+        return {}
+    source = json.loads((ROOT / 'data/2026/source_manifest.json').read_text(encoding='utf-8'))
+    status = source.get('contest_statuses', {}).get(contest_type, source['status'])
+    return {'result_status': status}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source-dir", type=Path, default=ROOT / "data/aggregates")
@@ -246,7 +254,7 @@ def main() -> int:
                 "dem_total": dem_total,
                 "rep_total": rep_total,
                 "major_party_contested": True,
-                **({"result_status": "unofficial"} if year == 2026 else {}),
+                **result_status(year, contest_type),
             })
     if not selected_years:
         expected_files = {entry["file"] for entry in manifest} | {"manifest.json"}
