@@ -25,7 +25,7 @@
         "margin": -4876,
         "margin_pct": -1.4251517658027877,
         "winner": "DEM",
-        "color": "#8bbde0"
+        "color": "#9ecae1"
       },
       "2": {
         "dem_votes": 164718,
@@ -37,7 +37,7 @@
         "margin": 12815,
         "margin_pct": 3.7415075224300676,
         "winner": "REP",
-        "color": "#fca793"
+        "color": "#fcae91"
       },
       "3": {
         "dem_votes": 178925,
@@ -49,7 +49,7 @@
         "margin": -13555,
         "margin_pct": -3.932678805602943,
         "winner": "DEM",
-        "color": "#8bbde0"
+        "color": "#9ecae1"
       },
       "4": {
         "dem_votes": 114245,

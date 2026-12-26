@@ -25,7 +25,7 @@
         "margin": -2082,
         "margin_pct": -12.146315850883846,
         "winner": "DEM",
-        "color": "#4795d2"
+        "color": "#3f8fc9"
       },
       "2": {
         "dem_votes": 5768,
@@ -133,7 +133,7 @@
         "margin": -2983,
         "margin_pct": -15.76305220883534,
         "winner": "DEM",
-        "color": "#4795d2"
+        "color": "#3f8fc9"
       },
       "11": {
         "dem_votes": 14974,
@@ -145,7 +145,7 @@
         "margin": 1518,
         "margin_pct": 4.65772759350741,
         "winner": "REP",
-        "color": "#fca793"
+        "color": "#fcae91"
       },
       "12": {
         "dem_votes": 9429,
@@ -181,7 +181,7 @@
         "margin": -5608,
         "margin_pct": -14.891526593908495,
         "winner": "DEM",
-        "color": "#4795d2"
+        "color": "#3f8fc9"
       },
       "15": {
         "dem_votes": 13985,
@@ -253,7 +253,7 @@
         "margin": -3940,
         "margin_pct": -14.487424621267833,
         "winner": "DEM",
-        "color": "#4795d2"
+        "color": "#3f8fc9"
       },
       "21": {
         "dem_votes": 19573,
@@ -265,7 +265,7 @@
         "margin": -4458,
         "margin_pct": -12.535500379608019,
         "winner": "DEM",
-        "color": "#4795d2"
+        "color": "#3f8fc9"
       },
       "22": {
         "dem_votes": 19029,
@@ -277,7 +277,7 @@
         "margin": -6023,
         "margin_pct": -18.37961550198352,
         "winner": "DEM",
-        "color": "#4795d2"
+        "color": "#3f8fc9"
       },
       "23": {
         "dem_votes": 17527,
@@ -289,7 +289,7 @@
         "margin": 650,
         "margin_pct": 1.7756166853334063,
         "winner": "REP",
-        "color": "#fca793"
+        "color": "#fcae91"
       },
       "24": {
         "dem_votes": 12789,
@@ -301,7 +301,7 @@
         "margin": 1118,
         "margin_pct": 3.9348185689649102,
         "winner": "REP",
-        "color": "#fca793"
+        "color": "#fcae91"
       },
       "25": {
         "dem_votes": 17752,
@@ -325,7 +325,7 @@
         "margin": -531,
         "margin_pct": -1.991075780869174,
         "winner": "DEM",
-        "color": "#8bbde0"
+        "color": "#9ecae1"
       },
       "27": {
         "dem_votes": 11173,
@@ -373,7 +373,7 @@
         "margin": 649,
         "margin_pct": 2.3516196825856945,
         "winner": "REP",
-        "color": "#fca793"
+        "color": "#fcae91"
       },
       "31": {
         "dem_votes": 13877,
@@ -433,7 +433,7 @@
         "margin": 1223,
         "margin_pct": 4.655855032739455,
         "winner": "REP",
-        "color": "#fca793"
+        "color": "#fcae91"
       },
       "36": {
         "dem_votes": 15082,
@@ -445,7 +445,7 @@
         "margin": -4558,
         "margin_pct": -17.335412467196594,
         "winner": "DEM",
-        "color": "#4795d2"
+        "color": "#3f8fc9"
       },
       "37": {
         "dem_votes": 18778,
@@ -469,7 +469,7 @@
         "margin": -3119,
         "margin_pct": -10.542861005949161,
         "winner": "DEM",
-        "color": "#4795d2"
+        "color": "#3f8fc9"
       },
       "39": {
         "dem_votes": 17311,
@@ -505,7 +505,7 @@
         "margin": -1579,
         "margin_pct": -5.917403687603058,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#5b9fd0"
       },
       "42": {
         "dem_votes": 15104,
@@ -517,7 +517,7 @@
         "margin": 1709,
         "margin_pct": 5.207984153588298,
         "winner": "REP",
-        "color": "#fca793"
+        "color": "#fcae91"
       },
       "43": {
         "dem_votes": 24770,
@@ -577,7 +577,7 @@
         "margin": -1501,
         "margin_pct": -4.670628870149672,
         "winner": "DEM",
-        "color": "#8bbde0"
+        "color": "#9ecae1"
       },
       "48": {
         "dem_votes": 10465,
@@ -613,7 +613,7 @@
         "margin": -545,
         "margin_pct": -2.377939700685021,
         "winner": "DEM",
-        "color": "#8bbde0"
+        "color": "#9ecae1"
       }
     }
   }
